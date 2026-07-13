@@ -28,3 +28,6 @@ python scrape.py
 git remote add origin https://github.com/NaaYU/lab-construction-analytics.git
 git push -u origin dev
 ```
+
+## Дополнительно
+Также импользовал cursor agent для автоматизации Git: группировка уже внесенных изменений, выполнение стандартных add/commit, дабы не делать все вручную через терминал.
