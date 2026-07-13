@@ -25,6 +25,6 @@ python scrape.py
 ## GitHub
 
 ```bash
-git remote add origin https://github.com/ВАШ_ЛОГИН/lab-construction-analytics.git
+git remote add origin https://github.com/NaaYU/lab-construction-analytics.git
 git push -u origin dev
 ```
