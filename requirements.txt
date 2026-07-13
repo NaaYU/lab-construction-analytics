@@ -1,0 +1,11 @@
+pandas
+openpyxl
+requests
+matplotlib
+seaborn
+plotly
+kaleido
+geopandas
+contextily
+tqdm
+numpy
